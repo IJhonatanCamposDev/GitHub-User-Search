@@ -1,0 +1,159 @@
+cript/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* VARIÁVEIS */
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --accent: #6366f1;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+}
+
+/* BODY */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CONTAINER */
+.container {
+  background-color: var(--card);
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+/* TÍTULO */
+h1 {
+  margin-bottom: 25px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: var(--accent);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* RESULTADO */
+#resultado {
+  margin-top: 30px;
+}
+
+/* CARD */
+.card {
+  background-color: #020617;
+  padding: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.4s ease;
+}
+
+.card img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* SKELETON */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #1e293b 25%,
+    #334155 37%,
+    #1e293b 63%
+  );
+  background-size: 400% 100%;
+  animation: skeleton 1.4s ease infinite;
+  height: 200px;
+  border-radius: 10px;
+}
+
+@keyframes skeleton {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+/* FAVORITOS */
+.favoritos-titulo {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.favorito {
+  background-color: #020617;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.favorito:hover {
+  background-color: #020617cc;
+}
